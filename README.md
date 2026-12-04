@@ -13,6 +13,12 @@
 | Infinite Stairs | ![infinite-stairs](sports/infinite-stairs/preview.png) | 60×36 | 18 |
 | Jump Rope | ![jump-rope](sports/jump-rope/preview.png) | 40×36 | 12 |
 
+## music
+
+| 러너 | 미리보기 | 크기 | 프레임 |
+|---|---|---|---|
+| Drummer | ![drummer](music/drummer/preview.png) | 60×36 | 16 |
+
 ## 사용 방법
 
 1. `<주제>/<이름>/<이름>-frames.zip`을 내려받아 압축을 풉니다.
@@ -32,11 +38,12 @@
 
 ## 다시 만들기
 
-`sports/`의 프레임은 `tools/` 아래 스크립트로 그립니다. 저장소 루트에서 실행합니다.
+프레임은 `tools/` 아래 스크립트로 그립니다. 저장소 루트에서 실행합니다.
 
 ```sh
 pip install pillow
 python3 tools/make_sports.py            # tennis-forehand, tennis-rally, soccer-shootout
 python3 tools/make_infinite_stairs.py   # infinite-stairs
 python3 tools/make_jump_rope.py         # jump-rope
+python3 tools/make_drummer.py           # music/drummer
 ```
