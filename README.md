@@ -11,6 +11,7 @@
 | Tennis Rally | ![tennis-rally](sports/tennis-rally/preview.png) | 100×36 | 18 |
 | Soccer Shootout | ![soccer-shootout](sports/soccer-shootout/preview.png) | 100×36 | 16 |
 | Infinite Stairs | ![infinite-stairs](sports/infinite-stairs/preview.png) | 60×36 | 18 |
+| Jump Rope | ![jump-rope](sports/jump-rope/preview.png) | 40×36 | 12 |
 
 ## 사용 방법
 
@@ -37,4 +38,5 @@
 pip install pillow
 python3 tools/make_sports.py            # tennis-forehand, tennis-rally, soccer-shootout
 python3 tools/make_infinite_stairs.py   # infinite-stairs
+python3 tools/make_jump_rope.py         # jump-rope
 ```
