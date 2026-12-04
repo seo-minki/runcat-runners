@@ -10,6 +10,7 @@
 | Tennis Forehand | ![tennis-forehand](sports/tennis-forehand/preview.png) | 64×36 | 18 |
 | Tennis Rally | ![tennis-rally](sports/tennis-rally/preview.png) | 100×36 | 18 |
 | Soccer Shootout | ![soccer-shootout](sports/soccer-shootout/preview.png) | 100×36 | 16 |
+| Infinite Stairs | ![infinite-stairs](sports/infinite-stairs/preview.png) | 60×36 | 18 |
 
 ## 사용 방법
 
@@ -30,9 +31,10 @@
 
 ## 다시 만들기
 
-`sports/`의 프레임은 `tools/make_sports.py`로 그립니다. 저장소 루트에서 실행합니다.
+`sports/`의 프레임은 `tools/` 아래 스크립트로 그립니다. 저장소 루트에서 실행합니다.
 
 ```sh
 pip install pillow
-python3 tools/make_sports.py
+python3 tools/make_sports.py            # tennis-forehand, tennis-rally, soccer-shootout
+python3 tools/make_infinite_stairs.py   # infinite-stairs
 ```
